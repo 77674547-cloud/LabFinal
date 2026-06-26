@@ -1,4 +1,4 @@
-# dfa_cli_compacto.py — versión reducida
+# dfa_cli_compacto.py — versión reducid0
 import sys, matplotlib.pyplot as plt, networkx as nx
 from matplotlib.patches import FancyArrowPatch
 
